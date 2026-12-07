@@ -96,3 +96,35 @@ html[dir="ltr"] .sinv__pin { transform: translate(-50%, -50%); }
 
 .sinv__stats--2 { margin-top: 14px; }
 .sinv__stats--2 b { font-size: clamp(30px, 2.8vw, 42px); }
+
+/* 2026-12-07 (Darb study, two scenarios): range figures + «السيناريوهان في سطر» table */
+.sinv__stats--2 { grid-template-columns: repeat(3, 1fr); }
+.sinv__stats--2 li:nth-child(3) { border-inline-start: 1px solid rgba(230, 196, 141, .16); }
+.sinv__stats--2 li:nth-child(4) { border-inline-start: 0; }
+.sinv__stats--2 li:nth-child(n+3) { border-top: 0; }
+.sinv__stats--2 li:nth-child(n+4) { border-top: 1px solid rgba(230, 196, 141, .16); }
+.sinv__cmp { margin-top: 26px; border: 1px solid rgba(230, 196, 141, .2); border-radius: 18px; padding: 22px 24px 10px; background: rgba(255, 255, 255, .02); }
+.sinv__cmph { margin: 0 0 12px; font-size: 18px; font-weight: 700; color: #f2dcae; }
+.sinv__cmph small { font-size: 13px; font-weight: 400; color: rgba(239, 225, 202, .55); margin-inline-start: 10px; }
+.sinv__cmpw { overflow-x: auto; }
+.sinv__cmp table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 560px; }
+.sinv__cmp th, .sinv__cmp td { padding: 11px 12px; text-align: start; border-top: 1px solid rgba(230, 196, 141, .12); color: rgba(239, 225, 202, .82); font-weight: 400; }
+.sinv__cmp thead th { border-top: 0; font-size: 13px; color: #e6c48d; font-weight: 700; }
+.sinv__cmp td[dir="ltr"] { text-align: right; font-variant-numeric: tabular-nums; }
+.sinv__cmp td b { color: #f2dcae; font-weight: 700; }
+.sinv__cmp td:last-child { color: #e6c48d; font-size: 14px; }
+@media (max-width: 900px) { .sinv__stats--2 { grid-template-columns: 1fr 1fr; }
+  .sinv__stats--2 li:nth-child(n) { border-inline-start: 0; border-top: 1px solid rgba(230, 196, 141, .16); }
+  .sinv__stats--2 li:nth-child(even) { border-inline-start: 1px solid rgba(230, 196, 141, .16); }
+  .sinv__stats--2 li:nth-child(-n+2) { border-top: 0; } }
+.sinv__stats b, .sinv__kv b { white-space: nowrap; }
+@media (max-width: 640px) {
+  .sinv__stats b { font-size: 27px; }
+  .sinv__stats--2 b { font-size: 25px; }
+  .sinv__stats li { padding: 22px 16px; }
+  .sinv__cmp { padding: 18px 14px 6px; }
+  .sinv__cmp table { min-width: 0; font-size: 13px; }
+  .sinv__cmp th, .sinv__cmp td { padding: 9px 6px; }
+  .sinv__cmp th:last-child, .sinv__cmp td:last-child { display: none; }
+  .sinv__cmp thead th { font-size: 12px; }
+}
