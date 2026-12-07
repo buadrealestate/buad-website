@@ -339,6 +339,7 @@ window.BUAD_EN = {
   'goal.5t': 'Aligned with Vision 2030',
   'goal.5': 'Supporting private-sector growth, raising project quality and empowering national talent',
   'pr.st.name': 'Fuel Station &amp; Service Facilities',
+  'pr.sub3': 'Phase One of Al Jumum Interface', 'st2.meta.title': 'Al Jumum Interface - Fuel Station & Service Facilities',
   'pr.sub2': 'Phase One of Al Jumum Interface · operated by Darb',
   'jp.ms.1': 'Investment contract signed with the Holy Capital Municipality and the land handed over',
   'jp.ms.1d': '2025',
