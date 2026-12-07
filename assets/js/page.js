@@ -325,6 +325,8 @@
       if (v !== undefined) el.innerHTML = v;
       if (el.classList.contains('split')) { const was = el.classList.contains('in'); split(el); if (was) el.classList.add('in'); }
     });
+    document.querySelectorAll('[data-href-en]').forEach(a => { if (a.dataset.hrefAr === undefined) a.dataset.hrefAr = a.getAttribute('href'); a.setAttribute('href', isEn ? a.dataset.hrefEn : a.dataset.hrefAr); });
+    document.querySelectorAll('[data-src-en]').forEach(m => { if (m.dataset.srcAr === undefined) m.dataset.srcAr = m.getAttribute('src'); m.setAttribute('src', isEn ? m.dataset.srcEn : m.dataset.srcAr); });
     html.lang = isEn ? 'en' : 'ar';
     html.dir = isEn ? 'ltr' : 'rtl';
     document.title = isEn ? (EN[document.body.dataset.title] || EN['meta.title']) : arTitle;
