@@ -93,3 +93,6 @@ html[dir="ltr"] .sinv__pin { transform: translate(-50%, -50%); }
   .sinv__track > i:nth-child(odd) b { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .sinv__dfill, .sinv__bar em, .sinv__back, .sinv__gain { transition: none; } }
+
+.sinv__stats--2 { margin-top: 14px; }
+.sinv__stats--2 b { font-size: clamp(30px, 2.8vw, 42px); }
