@@ -40,7 +40,7 @@
       ar: ['مطاعم وكافيهات', 'مجموعة متنوعة من المطاعم والمقاهي في أجواء مفتوحة على الممرات المظللة'],
       en: ['Restaurants & Cafés', 'A varied range of restaurants and cafés in an open setting along shaded walkways'] },
     { id: 'banks', k: 'biz', ph: 2, img: ['banks-mp0'],
-      ar: ['مجمع البنوك', 'خدمات مصرفية للزوار والسكان في مجمع واحد'],
+      ar: ['مجمع بنوك', 'خدمات مصرفية للزوار والسكان في مجمع واحد'],
       en: ['Banking Complex', 'Banking services for visitors and residents in one complex'] },
     { id: 'mosque', k: 'biz', ph: 2, img: ['mosque-mp0'],
       ar: ['مسجد', 'مسجدان يخدمان الزوار والمرتادين'],
