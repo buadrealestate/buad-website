@@ -384,7 +384,7 @@ window.BUAD_EN = {
   'p1.l0': 'Levelling the two hills beside the station site', 'p1.l1': 'Building the flood culvert', 'p1.l2': 'Levelling the land', 'p1.l3': 'Fencing the project', 'p1.l4': 'Building permit for the whole project',
   'dn.title': 'Completed so far', 'dn.0': 'Allocation decision', 'dn.1': 'Requirements kroki', 'dn.2': 'Survey report', 'dn.3': 'Hydrological study', 'dn.4': 'Feasibility studies', 'dn.5': 'Masterplan', 'dn.6': 'Fence building permit', 'dn.7': 'Site preparation permit', 
   'jp.loc.map': 'Project location on the map', 'jp.loc.docs': 'Official site documents',
-  'rq.btn.summary': 'Executive Summary of the Opportunity', 'dl.proj': 'Project overview', 'dl.projb': 'Wajhat Al Jumum - project overview',
+  'rq.btn.summary': 'Executive Summary of the Opportunity', 'dl.proj': 'Project overview', 'dl.projEn': 'English version', 'dl.projb': 'Wajhat Al Jumum - project overview',
   'vis.eyebrow': 'Visits we are honoured by', 'vis.title': 'Guests who honoured Buad',
   'rq.btn.zone': 'Request a space in this zone',
   // story cards + contact board (Oct 2026)

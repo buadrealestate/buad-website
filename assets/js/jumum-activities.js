@@ -140,7 +140,7 @@
     const a = A[cur], t = T(a), l = L();
     stage.dataset.id = a.id;
     showPhoto(IMG(a.img[photo] || a.img[0]));
-    $('.ja__count b').textContent = no(cur); $('.ja__count i').textContent = `/ ${A.length}`;
+    $('.ja__count b').textContent = no(cur); $('.ja__count i').textContent = '';   // no «/ 20» (user 2026-12-10)
     $('.ja__ph').textContent = PH[en() ? 'en' : 'ar'][a.ph];
     const tt = $('.ja__t'), dd = $('.ja__d');
     tt.textContent = t[0]; dd.textContent = t[1];
