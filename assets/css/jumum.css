@@ -30,7 +30,7 @@ main > section.jh > .jh__content { position: absolute; z-index: 2; inset-inline:
   border-top: 1.5px solid currentColor; border-inline-end: 1.5px solid currentColor; transform: translateX(1px) rotate(45deg); }
 html[dir="rtl"] .jh__back i::after { transform: translateX(-1px) rotate(45deg); }
 html[dir="ltr"] .jh__back i::after { transform: translateX(1px) rotate(-135deg); border-inline-end: 0; border-inline-start: 1.5px solid currentColor; }
-.jh__title { font-size: clamp(50px, 8.6vw, 136px); font-weight: 200; line-height: 1.1; letter-spacing: -.015em; text-shadow: 0 10px 50px rgba(20, 14, 10, .4); }
+.jh__title { font-size: clamp(50px, 8.6vw, 136px); font-weight:300; line-height: 1.1; letter-spacing: -.015em; text-shadow: 0 10px 50px rgba(20, 14, 10, .4); }
 .jh__sub { margin-top: 14px; font-size: clamp(18px, 1.9vw, 25px); font-weight: 300; color: rgba(239, 225, 202, .82); }
 .jh__actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
 .is-ready .jh__content .reveal-hero:nth-child(2) { transition-delay: .1s; }
@@ -52,7 +52,7 @@ html[dir="ltr"] .jh__back i::after { transform: translateX(1px) rotate(-135deg);
 .jnum + .jnum { border-inline-start: 1px solid var(--line); padding-inline-start: clamp(14px, 2vw, 28px); }
 .jnum dt { font-size: 14.5px; color: var(--muted); }
 .jnum dd { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; color: var(--brown); }
-.jnum dd b { font-size: clamp(30px, 3vw, 46px); font-weight: 200; line-height: 1; font-variant-numeric: tabular-nums; }
+.jnum dd b { font-size: clamp(30px, 3vw, 46px); font-weight:300; line-height: 1; font-variant-numeric: tabular-nums; }
 .jnum dd small { font-size: 15px; color: var(--tan); }
 
 /* ---------------------------------------------------------------- interactive plan */
@@ -102,7 +102,7 @@ html[lang="en"] .plan__road { letter-spacing: .16em; text-transform: uppercase; 
 html[lang="en"] .zcard__kicker { letter-spacing: .18em; text-transform: uppercase; font-size: 11.5px; }
 .zsplit { margin-top: 22px; display: grid; gap: 18px; }
 .zsplit div { display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: baseline; }
-.zsplit b { grid-row: span 2; font-size: 46px; font-weight: 200; line-height: 1; color: var(--sand); }
+.zsplit b { grid-row: span 2; font-size: 46px; font-weight:300; line-height: 1; color: var(--sand); }
 .zsplit span { font-size: 15px; color: var(--cream-text); }
 .zsplit em { font-style: normal; font-size: 13px; color: rgba(239, 225, 202, .55); text-align: start; }
 html[dir="rtl"] .zsplit em { text-align: right; }
@@ -117,7 +117,7 @@ html[dir="ltr"] .zbar i { transform-origin: 0 50%; }
 @keyframes zIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 .zcard__name { margin-top: 14px; font-size: clamp(24px, 2.2vw, 30px); font-weight: 400; line-height: 1.35; color: var(--cream-text); text-wrap: balance; }
 .zcard__area { margin-top: 22px; display: flex; align-items: baseline; gap: 8px; color: var(--sand); }
-.zcard__area b { font-size: 52px; font-weight: 200; line-height: 1; font-variant-numeric: tabular-nums; }
+.zcard__area b { font-size: 52px; font-weight:300; line-height: 1; font-variant-numeric: tabular-nums; }
 .zcard__area small { font-size: 15px; color: var(--tan); }
 .zcard__note { margin-top: 12px; font-size: 13px; color: rgba(239, 225, 202, .45); }
 
@@ -147,7 +147,7 @@ html[dir="ltr"] .phx__bar { transform-origin: 0 50%; }
 .phx.is-auto .phx__panel.is-open .phx__bar { animation: phxBar 6s linear forwards; }
 @keyframes phxBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .phx__body { position: absolute; inset-inline: 0; bottom: 0; padding: clamp(20px, 2.4vw, 34px); }
-.phx__no { display: block; font-size: clamp(44px, 4vw, 60px); font-weight: 200; line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--pc);
+.phx__no { display: block; font-size: clamp(44px, 4vw, 60px); font-weight:300; line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--pc);
   direction: ltr; text-align: right; transition: font-size .8s var(--spring); }
 html[dir="ltr"] .phx__no { text-align: left; }
 .phx__panel.is-open .phx__no { font-size: clamp(70px, 7vw, 110px); }
@@ -169,7 +169,7 @@ html[dir="ltr"] .phx__no { text-align: left; }
 .jloc__inner { position: relative; z-index: 1; }
 .jdist { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .jdist__item { padding: 28px 24px; border-radius: var(--r); background: rgba(43, 31, 25, .55); backdrop-filter: blur(14px); border: 1px solid var(--line-light); display: grid; gap: 8px; }
-.jdist__item b { font-size: clamp(44px, 5vw, 70px); font-weight: 200; line-height: 1; color: var(--sand); justify-self: start; }
+.jdist__item b { font-size: clamp(44px, 5vw, 70px); font-weight:300; line-height: 1; color: var(--sand); justify-self: start; }
 .jdist__item span { font-size: 15px; color: rgba(239, 225, 202, .78); }
 
 /* ---------------------------------------------------------------- invest + downloads */
@@ -248,7 +248,7 @@ html[dir="rtl"] .zcard__rq i::before { transform: translateX(1px) rotate(-135deg
 .jprog__meter.reveal { transform: none; }
 .jprog__top { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: end; gap: 20px clamp(24px, 4vw, 60px); }
 .jprog__pct { display: flex; align-items: flex-start; line-height: .85; direction: ltr; }
-.jprog__pct b { font-size: clamp(96px, 12vw, 176px); font-weight: 200; letter-spacing: -.04em; font-variant-numeric: tabular-nums;
+.jprog__pct b { font-size: clamp(96px, 12vw, 176px); font-weight:300; letter-spacing: -.04em; font-variant-numeric: tabular-nums;
   background: linear-gradient(180deg, #fbecc9, #e6c48d 55%, #b98a52); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .jprog__pct span { font-size: clamp(30px, 3.4vw, 50px); font-weight: 300; color: #e6c48d; margin-top: .2em; margin-left: 6px; }
 /* phones clipped the gradient digits (tight line box + negative tracking): give the glyphs room (2026-10-18) */
@@ -258,7 +258,7 @@ html[dir="rtl"] .zcard__rq i::before { transform: translateX(1px) rotate(-135deg
 .jprog__now i { width: 7px; height: 7px; border-radius: 50%; background: #e6c48d; align-self: center; animation: livePulse 1.8s ease-out infinite; }
 .jprog__now b { font-weight: 500; color: var(--sand); }
 .jprog__count { text-align: center; padding: 16px 22px; border-radius: 20px; background: rgba(246, 238, 226, .05); box-shadow: inset 0 0 0 1px rgba(237, 216, 186, .14); }
-.jprog__count b { display: block; font-size: clamp(36px, 3.6vw, 54px); font-weight: 200; line-height: 1; color: var(--sand); font-variant-numeric: tabular-nums; }
+.jprog__count b { display: block; font-size: clamp(36px, 3.6vw, 54px); font-weight:300; line-height: 1; color: var(--sand); font-variant-numeric: tabular-nums; }
 .jprog__count span { display: block; margin-top: 6px; max-width: 16ch; font-size: 13px; line-height: 1.5; color: rgba(239, 225, 202, .6); }
 
 .jprog__track { position: relative; height: 16px; margin-top: clamp(30px, 3.6vw, 46px); border-radius: 999px; background: rgba(246, 238, 226, .07);
@@ -518,7 +518,7 @@ html[dir="ltr"] .phr__line em { transform-origin: 0 50%; }
 .jt:hover { transform: translateY(-4px); }
 .jt__k { font-size: 13.5px; color: var(--muted); }
 .jt__v { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; color: var(--brown); }
-.jt__v b { font-size: clamp(34px, 3.2vw, 50px); font-weight: 200; line-height: 1; }
+.jt__v b { font-size: clamp(34px, 3.2vw, 50px); font-weight:300; line-height: 1; }
 .jt__v small { font-size: 14px; color: var(--tan); }
 .jt--site { grid-column: span 4; grid-row: span 2; min-height: 320px; color: var(--cream-text); background: radial-gradient(80% 70% at 70% 30%, rgba(230, 196, 141, .2), transparent 70%), linear-gradient(160deg, #3a2418, #1b120d); }
 .jt--site .jt__k { color: rgba(239, 225, 202, .7); } .jt--site .jt__v { color: #f6e7cf; } .jt--site .jt__v b { font-size: clamp(44px, 4.6vw, 72px); }

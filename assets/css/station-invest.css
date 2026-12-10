@@ -7,7 +7,7 @@
 .sinv .wrap { position: relative; }
 .sinv__head { max-width: 760px; margin-bottom: clamp(40px, 5vw, 70px); }
 .sinv__head .eyebrow { color: #e6c48d; }
-.sinv__head .h2 { color: #f6e7cf; font-size: clamp(38px, 5vw, 72px); font-weight: 200; line-height: 1.12; }
+.sinv__head .h2 { color: #f6e7cf; font-size: clamp(38px, 5vw, 72px); font-weight:300; line-height: 1.12; }
 .sinv__head .h2 b { font-weight: 700; background: linear-gradient(90deg, #f6dfb2, #d6ad72 60%, #b88550); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .sinv__head .lead { margin-top: 16px; color: rgba(239, 225, 202, .7); }
 
@@ -21,7 +21,7 @@
 .sinv.is-in .sinv__dfill { stroke-dasharray: var(--v) 100; }
 .sinv__dticks { fill: none; stroke: rgba(230, 196, 141, .4); stroke-width: 5; stroke-dasharray: .25 1.75; }
 .sinv__dval { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; text-align: center; gap: 6px; }
-.sinv__dval b { display: flex; align-items: baseline; direction: ltr; font-size: clamp(76px, 8vw, 120px); font-weight: 200; line-height: .9; color: #f8ecd8; }
+.sinv__dval b { display: flex; align-items: baseline; direction: ltr; font-size: clamp(76px, 8vw, 120px); font-weight:300; line-height: .9; color: #f8ecd8; }
 .sinv__dval b small { font-size: .38em; color: #e6c48d; margin-inline-start: 4px; }
 .sinv__dval > span { font-size: clamp(15px, 1.3vw, 18px); font-weight: 700; color: #e6c48d; }
 .sinv__dval em { font-style: normal; font-size: 12.5px; color: rgba(239, 225, 202, .55); }
@@ -34,7 +34,7 @@
 .sinv__kk { display: flex; align-items: center; gap: 10px; font-size: 14px; color: rgba(239, 225, 202, .72); }
 .sinv__kk i { width: 7px; height: 7px; transform: rotate(45deg); background: #e6c48d; }
 .sinv__kv { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-.sinv__kv b { font-size: clamp(40px, 4vw, 60px); font-weight: 200; line-height: 1; color: #f8ecd8; }
+.sinv__kv b { font-size: clamp(40px, 4vw, 60px); font-weight:300; line-height: 1; color: #f8ecd8; }
 .sinv__kv small { font-size: 15px; color: #e6c48d; }
 .sinv__bar { position: relative; height: 8px; border-radius: 8px; background: rgba(230, 196, 141, .1); overflow: hidden; }
 .sinv__bar em { position: absolute; inset-block: 0; inset-inline-start: 0; width: 0; border-radius: inherit; background: linear-gradient(90deg, #a87442, #e6c48d); transition: width 1.8s cubic-bezier(.32, .72, 0, 1) .3s; }
@@ -75,7 +75,7 @@ html[dir="ltr"] .sinv__pin { transform: translate(-50%, -50%); }
   box-shadow: inset 0 0 0 1px rgba(230, 196, 141, .16); }
 .sinv__stats li { display: grid; align-content: start; gap: 6px; padding: 26px 24px; }
 .sinv__stats li + li { border-inline-start: 1px solid rgba(230, 196, 141, .16); }
-.sinv__stats b { font-size: clamp(36px, 3.4vw, 52px); font-weight: 200; line-height: 1; color: #f2dcae; }
+.sinv__stats b { font-size: clamp(36px, 3.4vw, 52px); font-weight:300; line-height: 1; color: #f2dcae; }
 .sinv__stats small { font-size: 14px; color: #e6c48d; }
 .sinv__stats li > span { font-size: 14px; line-height: 1.6; color: rgba(239, 225, 202, .7); }
 .sinv__end { margin-top: clamp(30px, 4vw, 50px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
