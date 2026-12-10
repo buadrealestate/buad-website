@@ -2418,3 +2418,6 @@ html[dir="rtl"] .c2info__logo { align-self: flex-start !important; margin-inline
 .bfilm__play:hover i { transform: scale(1.07); background: rgba(239, 225, 202, .26); }
 .bfilm__frame.is-playing .bfilm__play { display: none; }
 @media (max-width: 760px) { .bfilm__frame { border-radius: 18px; } }
+
+/* 2026-12-10 (user): Tajawal ExtraLight (200) draws the three dots of «ش» as a caret, so Arabic text headings use 300 (numbers keep 200) */
+html[lang="ar"] :is(.jh__title, .display, .hero__title, .intro__title, .dorbit .dstrips__head .h2, .about2__title, .board__title, .jacts__head .h2, .gx__head .h2, .sinv__head .h2, .ph__title, .pfeat__title) { font-weight: 300; }
