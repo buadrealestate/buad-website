@@ -3,58 +3,61 @@
 <title>موقع مكتب بُعد</title><meta name="theme-color" content="#140c08">
 <meta name="robots" content="noindex, nofollow, noarchive"><meta name="description" content="الدور الثاني - مكتب رقم 7">
 <meta property="og:type" content="website"><meta property="og:url" content="https://buad.sa/office/"><meta property="og:title" content="موقع مكتب بُعد">
-<meta property="og:description" content="الدور الثاني - مكتب رقم 7"><meta property="og:site_name" content="بُعد"><meta property="og:image" content="https://buad.sa/office/og-office-2.jpg">
+<meta property="og:description" content="الدور الثاني - مكتب رقم 7"><meta property="og:site_name" content="بُعد"><meta property="og:image" content="https://buad.sa/office/og-office-3.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://buad.sa/office/og-office-2.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://buad.sa/office/og-office-3.jpg">
 <link rel="icon" type="image/png" href="../assets/img/favicon.png">
-<link rel="preload" as="image" href="city-m.webp" media="(max-aspect-ratio: 3/4)"><link rel="preload" as="image" href="city.webp" media="(min-aspect-ratio: 3/4)">
+<link rel="preload" as="image" href="office-m.webp" media="(max-aspect-ratio: 1/1)"><link rel="preload" as="image" href="office.webp" media="(min-aspect-ratio: 1/1)">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <noscript><meta http-equiv="refresh" content="4;url=https://maps.app.goo.gl/JChk56Y2rSuNMZT68"></noscript>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--y:42%;--out:cubic-bezier(.22,1,.36,1);--ratio:1.7771;--px:52.2%;--py:47.9%;--w:110vw}
+:root{--out:cubic-bezier(.22,1,.36,1);--r:1.7778;--px:60.0%;--py:65.2%;--fw:max(100vw,calc(100vh*var(--r)))}
 html,body{height:100%;background:#140c08;overflow:hidden}
 body{font-family:Tajawal,sans-serif;color:#f5e6cc}
 .sc{position:fixed;inset:0;overflow:hidden}
-/* the project point of the photo always sits exactly under the pin, on every screen */
-.ph{position:absolute;left:50%;top:var(--y);width:max(var(--w),calc(102vh*var(--ratio)));aspect-ratio:var(--ratio);margin:0;
-  transform-origin:0 0;animation:push 5100ms cubic-bezier(.3,0,.2,1) both}
-.ph img{position:absolute;display:block;width:100%;height:100%;left:calc(-1*var(--px));top:calc(-1*var(--py))}
-.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,8,.62),rgba(20,12,8,0) 24%),linear-gradient(0deg,#140c08 8%,rgba(20,12,8,.9) 30%,rgba(20,12,8,0) 56%)}
-.pt{position:absolute;left:50%;top:var(--y);width:0;height:0;direction:ltr}
-.pin{position:absolute;width:84px;left:-42px;bottom:0;filter:drop-shadow(0 10px 14px rgba(0,0,0,.55));animation:land .8s .35s cubic-bezier(.16,1,.3,1) both}
+/* the pin lives inside the photo, so it stands on the desk on every screen */
+.ph{position:absolute;width:var(--fw);aspect-ratio:var(--r);left:calc((100vw - var(--fw))*.5);top:calc((100vh - var(--fw)/var(--r))*.2);
+  transform-origin:var(--px) var(--py);animation:push 5100ms cubic-bezier(.3,0,.2,1) both}
+.ph picture img{display:block;width:100%;height:100%}
+.sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,12,8,.93),rgba(20,12,8,.82) 26%,rgba(20,12,8,0) 47%)}
+.pt{position:absolute;left:var(--px);top:var(--py);width:0;height:0;direction:ltr}
+.pin{position:absolute;width:76px;left:-38px;bottom:0;filter:drop-shadow(0 10px 14px rgba(0,0,0,.55));animation:land .8s .35s cubic-bezier(.16,1,.3,1) both}
 .pin img{display:block;width:100%}
-.rg{position:absolute;width:190px;height:84px;left:-95px;top:-42px;border:2px solid #f0d3a0;border-radius:50%;opacity:0;animation:ring 2s .85s cubic-bezier(.2,.6,.4,1) infinite}
+.rg{position:absolute;width:150px;height:48px;left:-75px;top:-24px;border:2px solid #f0d3a0;border-radius:50%;opacity:0;animation:ring 2s .85s cubic-bezier(.2,.6,.4,1) infinite}
 .rg+.rg{animation-delay:1.85s}
-.lg{position:absolute;top:calc(26px + env(safe-area-inset-top));left:50%;width:138px;margin-left:-69px}
-.tx{position:absolute;inset-inline:0;bottom:calc(clamp(30px,6vh,60px) + env(safe-area-inset-bottom));padding:0 24px;text-align:center}
-h1{font-size:clamp(38px,6.4vw,76px);font-weight:800;line-height:1.15;color:#fbeed6;animation:up .9s .55s var(--out) both}
-.at{display:flex;width:min(330px,86vw);margin:12px auto 0;border-block:1px solid rgba(240,211,160,.45);animation:up .9s .68s var(--out) both}
-.at div{flex:1;padding:11px 0 8px} .at div+div{border-right:1px solid rgba(240,211,160,.45)}
-.at span{display:block;font-size:16px;font-weight:500;color:#e3c9a1} .at b{display:block;font-size:26px;font-weight:700;line-height:1.3;color:#fbeed6}
-.cr{position:absolute;left:10px;bottom:6px;font-size:10px;color:#a98d6d;text-decoration:none;direction:ltr}
-.go{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;margin-top:20px;min-width:min(330px,86vw);height:58px;border-radius:29px;
+.tx{position:absolute;left:clamp(24px,4.5vw,96px);top:50%;transform:translateY(-50%);width:min(440px,29vw);text-align:right}
+h1{font-size:clamp(36px,4.8vw,78px);font-weight:800;line-height:1.15;color:#fbeed6;animation:up .9s .55s var(--out) both}
+.at{display:flex;margin-top:20px;border-block:1px solid rgba(240,211,160,.45);animation:up .9s .68s var(--out) both}
+.at div{flex:1;padding:14px 0 12px} .at div+div{border-right:1px solid rgba(240,211,160,.45);padding-right:22px}
+.at span{display:block;font-size:17px;font-weight:500;color:#e3c9a1} .at b{display:block;font-size:30px;font-weight:700;line-height:1.3;color:#fbeed6}
+.go{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-top:26px;height:58px;border-radius:29px;
   background:#f0d3a0;color:#24150e;font-size:18px;font-weight:700;text-decoration:none;isolation:isolate;animation:up .9s .8s var(--out) both;transition:transform .16s ease-out}
 .go:active{transform:scale(.97)} .go:focus-visible{outline:3px solid #fff3dc;outline-offset:4px}
 .go::before{content:"";position:absolute;inset:0;z-index:-1;background:#d3a360;transform:scaleX(0);transform-origin:100% 50%}
 .auto .go::before{animation:fill 4200ms linear both}
-@keyframes push{from{transform:scale(1)}to{transform:scale(1.16)}}
-@keyframes land{from{transform:translateY(-70vh)}to{transform:none}}
+@keyframes push{from{transform:scale(1)}to{transform:scale(1.07)}}
+@keyframes land{from{transform:translateY(-80vh)}to{transform:none}}
 @keyframes ring{0%{opacity:1;transform:scale(.15)}60%{opacity:.75}100%{opacity:0;transform:scale(1)}}
 @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes fill{to{transform:scaleX(1)}}
-@media (max-aspect-ratio:3/4){:root{--y:38%;--ratio:0.7333;--px:51.3%;--py:47.4%;--w:101vw}}
-@media (max-height:520px){:root{--y:46%}.lg{left:auto;right:24px;margin:0;width:104px}.tx{bottom:16px}h1{font-size:30px}.at{margin-top:4px}.at div{display:flex;gap:8px;justify-content:center;align-items:baseline;padding:4px 0 2px}.at b{font-size:20px}.go{margin-top:10px;height:44px}.pin{width:52px;left:-26px}}
+@media (max-aspect-ratio:1/1){
+  :root{--r:0.8889;--px:36.0%;--fw:max(100vw,calc(74vh*var(--r)))}
+  .ph{left:calc((100vw - var(--fw))*.12);top:0}
+  .sh{background:linear-gradient(0deg,#140c08 27%,rgba(20,12,8,.9) 36%,rgba(20,12,8,0) 50%)}
+  .tx{left:50%;top:auto;bottom:calc(clamp(26px,5vh,56px) + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(440px,calc(100vw - 48px));text-align:center}
+  h1{font-size:clamp(38px,10.500vw,64px)} .at{margin-top:14px} .at div+div{padding-right:0} .at b{font-size:27px} .go{margin-top:20px}
+}
+@media (max-height:520px) and (min-aspect-ratio:1/1){h1{font-size:34px}.at{margin-top:8px}.at div{padding:8px 0 6px}.at span{font-size:14px}.at b{font-size:22px}.go{margin-top:14px;height:48px}.pin{width:46px;left:-23px}}
 @media (prefers-reduced-motion:reduce){.ph,.pin,.rg,h1,.at,.go{animation:none}.rg{opacity:.5;transform:scale(.6)}.rg+.rg{display:none}}
 </style></head><body class="auto">
 <main class="sc">
-  <figure class="ph"><picture><source media="(max-aspect-ratio: 3/4)" srcset="city-m.webp"><img src="city.webp" alt="مجسم للحي حول مكتب بُعد"></picture></figure>
+  <figure class="ph"><picture><source media="(max-aspect-ratio: 1/1)" srcset="office-m.webp"><img src="office.webp" alt="استقبال مكتب بُعد"></picture>
+    <div class="pt" aria-hidden="true"><i class="rg"></i><i class="rg"></i><div class="pin"><img src="pin.webp" alt=""></div></div></figure>
   <div class="sh"></div>
-  <div class="pt" aria-hidden="true"><i class="rg"></i><i class="rg"></i><div class="pin"><img src="pin.webp" alt=""></div></div>
-  <img class="lg" src="../assets/img/logo-h-sand.png" alt="بُعد">
-  <div class="tx"><h1>مكتب بُعد</h1><div class="at"><div><span>الدور</span><b>الثاني</b></div><div><span>مكتب رقم</span><b>7</b></div></div><a class="go" href="https://maps.app.goo.gl/JChk56Y2rSuNMZT68">افتح الموقع في الخريطة</a></div>
-  <a class="cr" href="https://www.openstreetmap.org/copyright" rel="noopener">© OpenStreetMap contributors</a>
+  <div class="tx"><h1>مكتب بُعد</h1><div class="at"><div><span>الدور</span><b>الثاني</b></div><div><span>مكتب رقم</span><b>7</b></div></div>
+    <a class="go" href="https://maps.app.goo.gl/JChk56Y2rSuNMZT68">افتح الموقع في الخريطة</a></div>
 </main>
 <script>
 (function(){
